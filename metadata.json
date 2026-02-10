@@ -1,0 +1,5 @@
+{
+  "name": "DartMaster",
+  "description": "Une application de score de fléchettes simplifiée avec cible ergonomique et gestion d'équipes.",
+  "requestFramePermissions": []
+}
